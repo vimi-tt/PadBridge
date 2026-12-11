@@ -1,0 +1,13 @@
+#!/bin/sh
+# PadBridge AppRun entry point
+# This script is executed when the AppImage is run
+
+HERE="$(dirname "$(readlink -f "${0}")")"
+export PATH="${HERE}/usr/bin:${PATH}"
+export LD_LIBRARY_PATH="${HERE}/usr/lib:${LD_LIBRARY_PATH}"
+
+# Ensure we're in the right directory
+cd "${HERE}"
+
+# Execute the actual binary
+exec "${HERE}/usr/bin/padbridge" "$@"

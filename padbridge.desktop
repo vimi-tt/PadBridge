@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PadBridge
+GenericName=Gamepad XInput Bridge
+Comment=Bridge generic DirectInput/HID gamepads to XInput/SDL2 for games
+Exec=padbridge
+Icon=padbridge
+Terminal=false
+Categories=Game;Utility;Settings;
+StartupNotify=true
+Keywords=gamepad;controller;xinput;sdl2;wine;proton;

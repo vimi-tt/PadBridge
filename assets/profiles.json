@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Logitech F310 / F510 / F710 (XInput Mode)",
+    "vidpid": "046d:c21f",
+    "mapping": {
+      "A": "b0", "B": "b1", "X": "b2", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "b12", "DPadDown": "b13", "DPadLeft": "b14", "DPadRight": "b15",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3",
+      "TriggerLeft": "a4", "TriggerRight": "a5"
+    }
+  },
+  {
+    "name": "Logitech F310 / F510 / F710 (DirectInput Mode)",
+    "vidpid": "046d:c216",
+    "mapping": {
+      "A": "b1", "B": "b2", "X": "b0", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "b12", "DPadDown": "b13", "DPadLeft": "b14", "DPadRight": "b15",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3"
+    }
+  },
+  {
+    "name": "8BitDo Pro 2 / SN30 Pro+",
+    "vidpid": "2dc8:9025",
+    "mapping": {
+      "A": "b0", "B": "b1", "X": "b2", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "b12", "DPadDown": "b13", "DPadLeft": "b14", "DPadRight": "b15",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3",
+      "TriggerLeft": "a4", "TriggerRight": "a5"
+    }
+  },
+  {
+    "name": "Xbox 360 Controller (Wired)",
+    "vidpid": "045e:028e",
+    "mapping": {
+      "A": "b0", "B": "b1", "X": "b2", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "a2", "RightTrigger": "a5",
+      "Back": "b6", "Start": "b7",
+      "LeftThumb": "b8", "RightThumb": "b9",
+      "DPadUp": "b10", "DPadDown": "b11", "DPadLeft": "b12", "DPadRight": "b13",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a3", "RightY": "a4"
+    }
+  },
+  {
+    "name": "Xbox One Controller (Bluetooth)",
+    "vidpid": "045e:02fd",
+    "mapping": {
+      "A": "b0", "B": "b1", "X": "b2", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "a2", "RightTrigger": "a5",
+      "Back": "b6", "Start": "b7",
+      "LeftThumb": "b8", "RightThumb": "b9",
+      "DPadUp": "b10", "DPadDown": "b11", "DPadLeft": "b12", "DPadRight": "b13",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a3", "RightY": "a4"
+    }
+  },
+  {
+    "name": "DualShock 4 (Wired/Bluetooth)",
+    "vidpid": "054c:05c4",
+    "mapping": {
+      "A": "b1", "B": "b2", "X": "b0", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "h0.1", "DPadDown": "h0.4", "DPadLeft": "h0.8", "DPadRight": "h0.2",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3",
+      "TriggerLeft": "a4", "TriggerRight": "a5"
+    }
+  },
+  {
+    "name": "DualSense (PS5 Controller)",
+    "vidpid": "054c:0ce6",
+    "mapping": {
+      "A": "b1", "B": "b2", "X": "b0", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "h0.1", "DPadDown": "h0.4", "DPadLeft": "h0.8", "DPadRight": "h0.2",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3",
+      "TriggerLeft": "a4", "TriggerRight": "a5"
+    }
+  },
+  {
+    "name": "Nintendo Switch Pro Controller",
+    "vidpid": "057e:2009",
+    "mapping": {
+      "A": "b0", "B": "b1", "X": "b2", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "b12", "DPadDown": "b13", "DPadLeft": "b14", "DPadRight": "b15",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3"
+    }
+  },
+  {
+    "name": "Generic Dual Analog (DirectInput Standard)",
+    "vidpid": "*",
+    "mapping": {
+      "A": "b1", "B": "b2", "X": "b0", "Y": "b3",
+      "LeftShoulder": "b4", "RightShoulder": "b5",
+      "LeftTrigger": "b6", "RightTrigger": "b7",
+      "Back": "b8", "Start": "b9",
+      "LeftThumb": "b10", "RightThumb": "b11",
+      "DPadUp": "b12", "DPadDown": "b13", "DPadLeft": "b14", "DPadRight": "b15",
+      "LeftX": "a0", "LeftY": "a1", "RightX": "a2", "RightY": "a3"
+    }
+  }
+]

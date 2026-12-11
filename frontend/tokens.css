@@ -1,0 +1,85 @@
+:root {
+  /* Color Roles — M3 Dark Theme (Seed #7C9CFF) */
+  --md-sys-color-primary: #A9BFFF;
+  --md-sys-color-on-primary: #0B1E4D;
+  --md-sys-color-primary-container: #2B3F7A;
+  --md-sys-color-on-primary-container: #DCE4FF;
+
+  --md-sys-color-secondary: #BFC6DC;
+  --md-sys-color-on-secondary: #293042;
+  --md-sys-color-secondary-container: #3F4759;
+  --md-sys-color-on-secondary-container: #DCE2F9;
+
+  --md-sys-color-tertiary: #B8D98B;
+  --md-sys-color-on-tertiary: #22360A;
+  --md-sys-color-tertiary-container: #2E3F17;
+  --md-sys-color-on-tertiary-container: #D4F5A4;
+
+  --md-sys-color-error: #FFB4AB;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000A;
+  --md-sys-color-on-error-container: #FFDAD6;
+
+  --md-sys-color-warning: #F6C873;
+  --md-sys-color-warning-container: #4A3409;
+  --md-sys-color-on-warning-container: #FFE6B3;
+
+  --md-sys-color-surface: #1B1B24;
+  --md-sys-color-surface-container-lowest: #16161E;
+  --md-sys-color-surface-container-low: #1F2030;
+  --md-sys-color-surface-container: #232537;
+  --md-sys-color-surface-container-high: #2D2F44;
+  --md-sys-color-surface-container-highest: #363850;
+
+  --md-sys-color-on-surface: #E3E1EC;
+  --md-sys-color-on-surface-variant: #C5C6D4;
+  --md-sys-color-outline: #8F90A0;
+  --md-sys-color-outline-variant: #444656;
+
+  --md-sys-color-inverse-surface: #E3E1EC;
+  --md-sys-color-inverse-on-surface: #1B1B24;
+  --md-sys-color-inverse-primary: #3B55A4;
+
+  /* State Layer Opacities */
+  --state-hover: 0.08;
+  --state-focus: 0.12;
+  --state-pressed: 0.12;
+
+  /* Typography */
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Shape Scale (M3 Expressive) */
+  --shape-xs: 4px;
+  --shape-sm: 8px;
+  --shape-md: 12px;
+  --shape-lg: 16px;
+  --shape-xl: 28px;
+  --shape-full: 9999px;
+
+  /* Spacing Scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Elevation Shadows (only for menus/dialogs; surfaces use tonal steps) */
+  --elevation-2: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --elevation-3: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --scrim-color: rgba(0, 0, 0, 0.5);
+
+  /* Motion (M3 Expressive Spring Fallbacks) */
+  --motion-spatial: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --motion-effects: 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-spatial: 100ms linear;
+    --motion-effects: 100ms linear;
+  }
+}
