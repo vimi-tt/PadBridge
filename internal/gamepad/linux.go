@@ -1,7 +1,6 @@
 package gamepad
 
 import (
-	"bufio"
 	"context"
 	"encoding/binary"
 	"fmt"
@@ -221,32 +220,22 @@ func probeGamepad(path string) (Info, error) {
 }
 
 func readID(idPath string) (vendor, product, version, bustype uint16) {
-	data, err := os.ReadFile(idPath)
-	if err != nil {
-		return 0, 0, 0, 0
+	readHex := func(name string) uint16 {
+		data, err := os.ReadFile(filepath.Join(idPath, name))
+		if err != nil {
+			return 0
+		}
+		v, err := strconv.ParseUint(strings.TrimSpace(string(data)), 16, 16)
+		if err != nil {
+			return 0
+		}
+		return uint16(v)
 	}
 
-	scanner := bufio.NewScanner(strings.NewReader(string(data)))
-	for scanner.Scan() {
-		line := strings.TrimSpace(scanner.Text())
-		parts := strings.SplitN(line, "=", 2)
-		if len(parts) != 2 {
-			continue
-		}
-		key := strings.TrimSpace(parts[0])
-		val := strings.TrimSpace(parts[1])
-		v, _ := strconv.ParseUint(val, 16, 16)
-		switch key {
-		case "bustype":
-			bustype = uint16(v)
-		case "vendor":
-			vendor = uint16(v)
-		case "product":
-			product = uint16(v)
-		case "version":
-			version = uint16(v)
-		}
-	}
+	bustype = readHex("bustype")
+	vendor = readHex("vendor")
+	product = readHex("product")
+	version = readHex("version")
 	return
 }
 
